@@ -24,9 +24,9 @@ GREY = (110, 106, 100)
 
 
 def font(name, size, weight):
-    f = ImageFont.truetype(os.path.join(FONTS, name), size)
-    f.set_variation_by_name(weight)
-    return f
+    # Polices statiques (les polices variables décalent les accents)
+    base = name.replace(".ttf", "")
+    return ImageFont.truetype(os.path.join(FONTS, f"{base}-{weight}.ttf"), size)
 
 
 def wrap(draw, text, fnt, width):

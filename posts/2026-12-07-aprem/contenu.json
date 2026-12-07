@@ -1,0 +1,34 @@
+{
+  "theme": "Course et santé mentale",
+  "slides": [
+    {
+      "label": "Course et mental",
+      "title": "Ce que la course fait à ta tête",
+      "body": "3 résultats de la science qui changent tout",
+      "hook": "Glisse pour le premier →"
+    },
+    {
+      "label": "Fait n°1",
+      "title": "15 minutes qui protègent ton moral",
+      "body": "Remplacer 15 minutes assis par 15 minutes de course est associé à 26 % de risque de dépression en moins\nUne étude basée sur la génétique de centaines de milliers de personnes",
+      "source": "Choi et al., JAMA Psychiatry 2019 (Harvard / Massachusetts General Hospital)",
+      "hook": "Le 2e vient de 218 études →"
+    },
+    {
+      "label": "Fait n°2",
+      "title": "Marcher ou courir, un vrai soin",
+      "body": "218 essais, plus de 14 000 personnes : la marche et le jogging réduisent nettement les symptômes de dépression\nLes chercheurs les placent aux côtés de la thérapie et des médicaments, pas à leur place",
+      "source": "Noetel et al., BMJ 2024",
+      "hook": "Le 3e va te donner envie d'appeler un ami →"
+    },
+    {
+      "label": "Fait n°3",
+      "title": "À plusieurs, c'est encore mieux",
+      "body": "Dans la même analyse, l'effet était plus fort quand le sport se faisait en groupe\nEt quand le programme était clair : quand, combien, comment",
+      "source": "Noetel et al., BMJ 2024",
+      "hook": "Chaque sortie compte →"
+    }
+  ],
+  "cta": "Envoie ce post à la personne avec qui tu veux courir",
+  "caption": "Courir, ce n'est pas que pour les jambes\nQuelques minutes suffisent pour faire du bien à la tête\nEt si tu as besoin d'aide, parler à un professionnel reste essentiel 🤍\n\nTo each their own finish line\n\n#runningtowards #running #santementale #course #motivation"
+}
