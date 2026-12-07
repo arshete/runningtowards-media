@@ -12,7 +12,7 @@
    - légende en français, phrase de marque en anglais, **5 hashtags maximum** dont #runningtowards.
 5. `python3 tools/carousel.py posts/AAAA-MM-JJ/contenu.json posts/AAAA-MM-JJ`, puis regarder chaque slide : aucun texte ne doit déborder ni chevaucher la source ou l'accroche (raccourcir si besoin).
 6. Commit + push sur `main`.
-7. Programmer dans Metricool (brand 7662651, TikTok uniquement) à 10:00 Europe/Paris avec `autoPublish: false` (notification au téléphone, l'utilisateur publie lui-même), `commercialContentOwnBrand: true`, médias = liens `https://raw.githubusercontent.com/arshete/runningtowards-media/main/posts/AAAA-MM-JJ/slideN.jpg`.
+7. Programmer dans Metricool (brand 7662651, TikTok uniquement) à 10:00 Europe/Paris avec `autoPublish: true` (publication automatique en public, choix de l'utilisateur le 7/12/2026), `autoAddMusic: true` (musique choisie par TikTok), `commercialContentOwnBrand: true`, médias = liens `https://raw.githubusercontent.com/arshete/runningtowards-media/main/posts/AAAA-MM-JJ/slideN.jpg`.
 
 ## Charte
 Crème #F3EFE7 · encre #141414 · terre cuite #B5462A · Cormorant Garamond (titres) · Montserrat (textes). Tout est déjà dans `tools/`.
