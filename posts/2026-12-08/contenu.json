@@ -1,0 +1,34 @@
+{
+  "theme": "La science de la course",
+  "slides": [
+    {
+      "label": "La science de la course",
+      "title": "3 choses que la course fait pour toi",
+      "body": "Et que presque personne ne sait",
+      "hook": "Glisse pour la première →"
+    },
+    {
+      "label": "Fait n°1",
+      "title": "Le « runner's high » ne vient pas des endorphines",
+      "body": "Elles ne passent pas jusqu'au cerveau\nLa piste la plus sérieuse : les endocannabinoïdes, des molécules fabriquées par ton propre corps",
+      "source": "Fuss et al., PNAS 2015 · Siebers et al., Psychoneuroendocrinology 2021",
+      "hook": "La 2e remonte à 2 millions d'années →"
+    },
+    {
+      "label": "Fait n°2",
+      "title": "Ton corps est fait pour courir longtemps",
+      "body": "L'humain est un piètre sprinteur, mais l'un des meilleurs coureurs d'endurance du monde animal\nUne capacité apparue il y a environ 2 millions d'années",
+      "source": "Bramble & Lieberman, Nature 2004",
+      "hook": "La 3e va te surprendre →"
+    },
+    {
+      "label": "Fait n°3",
+      "title": "5 à 10 minutes par jour suffisent",
+      "body": "55 000 adultes suivis pendant 15 ans : les coureurs avaient 30 % de risque de décès en moins\nEt vivaient en moyenne 3 ans de plus, même en courant lentement",
+      "source": "Lee et al., Journal of the American College of Cardiology 2014",
+      "hook": "Chaque foulée compte →"
+    }
+  ],
+  "cta": "Envoie ce post à quelqu'un qui court vers son objectif",
+  "caption": "Pas besoin de courir un marathon pour que ça compte\n5 minutes, 10 km ou 42 : chaque ligne d'arrivée est la tienne\nLequel des 3 tu ne connaissais pas ? 👇\n\nTo each their own finish line\n\n#runningtowards #running #course #motivation #sciencedusport"
+}
