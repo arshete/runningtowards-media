@@ -1,0 +1,34 @@
+{
+  "theme": "Histoire du marathon",
+  "slides": [
+    {
+      "label": "Histoire du marathon",
+      "title": "3 histoires que tu ignores sur le marathon",
+      "body": "De Windsor à Los Angeles",
+      "hook": "Glisse pour la première →"
+    },
+    {
+      "label": "Fait n°1",
+      "title": "42,195 km : la faute à la famille royale",
+      "body": "Aux Jeux de Londres 1908, le départ est donné au château de Windsor et l'arrivée devant la loge royale du stade\nCette distance devient officielle en 1921",
+      "source": "Encyclopædia Britannica · Musée Olympique (CIO)",
+      "hook": "La 2e s'est jouée à Boston →"
+    },
+    {
+      "label": "Fait n°2",
+      "title": "Boston 1967 : le dossard 261",
+      "body": "Kathrine Switzer s'inscrit sous « K. V. Switzer »\nUn organisateur tente de lui arracher son dossard en pleine course, elle finit quand même : première femme inscrite à terminer Boston",
+      "source": "Musée Olympique (CIO), Google Arts & Culture",
+      "hook": "La 3e va te surprendre →"
+    },
+    {
+      "label": "Fait n°3",
+      "title": "Le marathon féminin olympique date de 1984",
+      "body": "88 ans après le premier marathon olympique\nL'Américaine Joan Benoit remporte cette toute première course à Los Angeles",
+      "source": "World Athletics · Encyclopædia Britannica",
+      "hook": "Chaque ligne d'arrivée a son histoire →"
+    }
+  ],
+  "cta": "Envoie ce post à quelqu'un qui prépare son marathon",
+  "caption": "Derrière chaque kilomètre, il y a une histoire\nCelle de Kathrine Switzer nous rappelle que certaines lignes d'arrivée se méritent deux fois\nTu connaissais laquelle ? 👇\n\nTo each their own finish line\n\n#runningtowards #marathon #running #course #histoire"
+}
