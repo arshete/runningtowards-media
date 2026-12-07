@@ -1,0 +1,34 @@
+{
+  "theme": "Sommeil et performance",
+  "slides": [
+    {
+      "label": "Sommeil et course",
+      "title": "Ton meilleur entraînement se fait au lit",
+      "body": "3 études qui vont changer tes nuits",
+      "hook": "Glisse pour la première →"
+    },
+    {
+      "label": "Fait n°1",
+      "title": "Dormir plus, courir plus vite",
+      "body": "Des basketteurs de Stanford ont dormi près de 2 h de plus par nuit pendant 5 à 7 semaines\nRésultat : sprint plus rapide (16,2 s → 15,5 s) et 9 % de lancers francs réussis en plus",
+      "source": "Mah et al., Sleep 2011 (Université Stanford)",
+      "hook": "La 2e parle de blessures →"
+    },
+    {
+      "label": "Fait n°2",
+      "title": "Moins de 8 h, plus de blessures",
+      "body": "Chez de jeunes sportifs, ceux qui dormaient moins de 8 h par nuit avaient 1,7 fois plus de risques de s'être blessés",
+      "source": "Milewski et al., Journal of Pediatric Orthopaedics 2014",
+      "hook": "La 3e confirme →"
+    },
+    {
+      "label": "Fait n°3",
+      "title": "Le sommeil protège",
+      "body": "Chez 340 jeunes athlètes de haut niveau, dormir plus de 8 h en semaine réduisait de 61 % le risque d'une nouvelle blessure",
+      "source": "von Rosen et al., Scand J Med Sci Sports 2017",
+      "hook": "Ce soir, couche-toi un peu plus tôt →"
+    }
+  ],
+  "cta": "Envoie ce post à quelqu'un qui court mais ne dort pas assez",
+  "caption": "On parle beaucoup d'entraînement, rarement de sommeil\nPourtant c'est la nuit que ton corps se reconstruit\nTu dors combien d'heures, toi ? 👇\n\nTo each their own finish line\n\n#runningtowards #running #sommeil #recuperation #course"
+}

@@ -1,0 +1,34 @@
+{
+  "theme": "Le corps du coureur",
+  "slides": [
+    {
+      "label": "Ton corps en course",
+      "title": "Ce que ton corps encaisse à chaque foulée",
+      "body": "Et pourquoi tu n'as pas à t'inquiéter",
+      "hook": "Glisse pour la première →"
+    },
+    {
+      "label": "Fait n°1",
+      "title": "Jusqu'à 10 fois ton poids",
+      "body": "À chaque appui en course, ton tendon d'Achille supporte une force estimée entre 5 et 10 fois ton poids",
+      "source": "Burdett 1982, « Forces predicted at the ankle during running »",
+      "hook": "La 2e compare avec la marche →"
+    },
+    {
+      "label": "Fait n°2",
+      "title": "Deux fois plus qu'en marchant",
+      "body": "Selon un modèle du pied, le tendon d'Achille passe d'environ 3,9 fois le poids du corps en marchant à 7,7 fois en courant",
+      "source": "Giddings et al. 2000, « Calcaneal loading during walking and running »",
+      "hook": "La 3e va rassurer tes genoux →"
+    },
+    {
+      "label": "Fait n°3",
+      "title": "Courir n'use pas tes genoux",
+      "body": "17 études, plus de 114 000 personnes : 3,5 % d'arthrose de la hanche ou du genou chez les coureurs loisir\nContre 10,2 % chez les sédentaires",
+      "source": "Alentorn-Geli et al., JOSPT 2017",
+      "hook": "Ton corps est fait pour ça →"
+    }
+  ],
+  "cta": "Envoie ce post à quelqu'un qui dit que courir abîme les genoux",
+  "caption": "Ton corps est bien plus solide que tu ne le crois\nIl encaisse, il s'adapte, il se renforce\nTu connaissais le chiffre des genoux ? 👇\n\nTo each their own finish line\n\n#runningtowards #running #course #genoux #santé"
+}
