@@ -1,0 +1,34 @@
+{
+  "theme": "Motivation : il n'y a pas d'âge",
+  "slides": [
+    {
+      "label": "Motivation",
+      "title": "Il n'y a pas d'âge pour courir",
+      "body": "3 histoires qui le prouvent",
+      "hook": "Glisse pour la première →"
+    },
+    {
+      "label": "Fait n°1",
+      "title": "Moins de 3 h après 70 ans",
+      "body": "En 2003, Ed Whitlock devient le premier homme de plus de 70 ans à courir un marathon en moins de 3 h\nL'année suivante, à 73 ans, il descend à 2 h 54",
+      "source": "World Athletics",
+      "hook": "La 2e est encore plus folle →"
+    },
+    {
+      "label": "Fait n°2",
+      "title": "Moins de 4 h à 85 ans",
+      "body": "En 2016 à Toronto, Ed Whitlock court un marathon en 3 h 56 à 85 ans\nIl bat de 38 minutes le record de sa catégorie d'âge",
+      "source": "Global News 2016 · World Athletics",
+      "hook": "La 3e a 100 ans →"
+    },
+    {
+      "label": "Fait n°3",
+      "title": "Un marathon à 100 ans",
+      "body": "En 2011, Fauja Singh termine le marathon de Toronto en un peu plus de 8 h, à 100 ans selon son passeport\nFaute d'acte de naissance, le record n'a pas été homologué",
+      "source": "NPR · Guinness World Records, 2011",
+      "hook": "Ton âge n'est pas une limite →"
+    }
+  ],
+  "cta": "Envoie ce post à quelqu'un qui se croit trop vieux pour courir",
+  "caption": "Il n'est jamais trop tard pour faire ton premier pas\nÀ 20, 50 ou 85 ans, chaque ligne d'arrivée compte\nTu as commencé à courir à quel âge ? 👇\n\nTo each their own finish line\n\n#runningtowards #running #motivation #course #jamaistroptard"
+}

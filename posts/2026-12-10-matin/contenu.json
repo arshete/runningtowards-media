@@ -1,0 +1,34 @@
+{
+  "theme": "Courir dans la nature",
+  "slides": [
+    {
+      "label": "Courir dehors",
+      "title": "Pourquoi courir dehors fait autant de bien",
+      "body": "3 études sur la nature et le moral",
+      "hook": "Glisse pour la première →"
+    },
+    {
+      "label": "Fait n°1",
+      "title": "5 minutes suffisent",
+      "body": "10 études, 1 252 personnes : bouger dans la nature améliore l'humeur et l'estime de soi\nLe plus fort effet sur l'estime de soi venait d'une séance de 5 minutes",
+      "source": "Barton & Pretty, Environmental Science & Technology 2010",
+      "hook": "La 2e compare avec la salle →"
+    },
+    {
+      "label": "Fait n°2",
+      "title": "Dehors plutôt que sur un tapis",
+      "body": "Selon une revue de 11 études, bouger dans la nature apportait plus d'énergie et moins de tension qu'en intérieur\nEt donnait plus envie de recommencer",
+      "source": "Thompson Coon et al., Environmental Science & Technology 2011",
+      "hook": "La 3e te donne un objectif →"
+    },
+    {
+      "label": "Fait n°3",
+      "title": "2 heures par semaine",
+      "body": "Près de 20 000 personnes : passer au moins 120 minutes par semaine dans la nature est associé à une meilleure santé\nEn une seule fois ou en plusieurs sorties",
+      "source": "White et al., Scientific Reports 2019",
+      "hook": "Ta prochaine sortie se fera dehors →"
+    }
+  ],
+  "cta": "Envoie ce post à ton binôme de sorties nature",
+  "caption": "Pas besoin d'aller loin : un parc, un canal, un chemin\nQuelques minutes dehors et ta tête respire\nTu cours plutôt en ville ou en nature ? 👇\n\nTo each their own finish line\n\n#runningtowards #running #nature #course #bienetre"
+}

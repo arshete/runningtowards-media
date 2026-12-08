@@ -9,6 +9,7 @@ Champs d'une slide : label, title, body (lignes séparées par \n), source, hook
 """
 import json
 import os
+import re
 import sys
 
 from PIL import Image, ImageDraw, ImageFont
@@ -41,6 +42,10 @@ def wrap(draw, text, fnt, width):
     # Espaces insécables typographiques : jamais de « ? » ou « : » seul en début de ligne
     for a, b in ((" ?", "\u00a0?"), (" !", "\u00a0!"), (" :", "\u00a0:"), (" »", "\u00a0»"), ("« ", "«\u00a0")):
         text = text.replace(a, b)
+    # Ne pas couper les nombres et leurs unités : « 16 500 m », « 2 h 54 », « 3 min 59 s »
+    text = re.sub(r"(\d) (?=\d{3}\b)", "\\1\u00a0", text)
+    text = re.sub(r"(\d) (?=(?:h|min|s|m|km|km/h|mm|ans|jours)\b|%)", "\\1\u00a0", text)
+    text = re.sub(r"\b(h|min|s) (?=\d)", "\\1\u00a0", text)
     for para in text.split("\n"):
         words, cur = [w for w in para.split(" ") if w], ""
         for w in words:

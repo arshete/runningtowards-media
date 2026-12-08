@@ -1,0 +1,34 @@
+{
+  "theme": "Les marathons géants",
+  "slides": [
+    {
+      "label": "Courir ensemble",
+      "title": "Les marathons n'ont jamais été aussi populaires",
+      "body": "3 chiffres records",
+      "hook": "Glisse pour la première →"
+    },
+    {
+      "label": "Fait n°1",
+      "title": "61 139 arrivants à New York",
+      "body": "Le 1er novembre 2026, le marathon de New York bat le record du plus grand nombre d'arrivants sur un marathon\nDont plus de 15 000 coureurs venus de 153 pays",
+      "source": "Guinness World Records",
+      "hook": "La 2e se passe à Londres →"
+    },
+    {
+      "label": "Fait n°2",
+      "title": "1,34 million de candidats",
+      "body": "Pour le marathon de Londres 2027, 1 338 544 personnes ont tenté leur chance au tirage au sort\nUn record mondial",
+      "source": "London Marathon Events, 2026",
+      "hook": "La 3e fait du bien →"
+    },
+    {
+      "label": "Fait n°3",
+      "title": "87,5 millions de livres",
+      "body": "Le marathon de Londres 2026 a récolté plus de 87,5 millions de livres pour des associations\nUn record du monde pour un événement caritatif d'un jour",
+      "source": "London Marathon Events, 2026",
+      "hook": "Ta place est sur la ligne de départ →"
+    }
+  ],
+  "cta": "Envoie ce post à la personne avec qui tu veux courir un marathon",
+  "caption": "On court seul, mais jamais vraiment seul\nDes dizaines de milliers de personnes, chacune avec sa propre ligne d'arrivée\nTu rêves de quel marathon ? 👇\n\nTo each their own finish line\n\n#runningtowards #marathon #running #course #motivation"
+}

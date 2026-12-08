@@ -1,0 +1,34 @@
+{
+  "theme": "Usain Bolt en chiffres",
+  "slides": [
+    {
+      "label": "Records",
+      "title": "Usain Bolt en 3 chiffres fous",
+      "body": "Berlin, août 2009",
+      "hook": "Glisse pour la première →"
+    },
+    {
+      "label": "Fait n°1",
+      "title": "9,58 secondes",
+      "body": "Le 16 août 2009, aux Mondiaux de Berlin, Usain Bolt court le 100 m en 9,58 s\nUn nouveau record du monde",
+      "source": "World Athletics",
+      "hook": "La 2e se mesure en km/h →"
+    },
+    {
+      "label": "Fait n°2",
+      "title": "Environ 44 km/h",
+      "body": "Entre 60 et 80 m, il atteint en moyenne 12,34 mètres par seconde\nSoit environ 44 km/h, à pied",
+      "source": "Maćkała & Mero, Journal of Human Kinetics 2013",
+      "hook": "La 3e compte ses foulées →"
+    },
+    {
+      "label": "Fait n°3",
+      "title": "41 foulées pour 100 m",
+      "body": "Pour ce record, il n'a eu besoin que d'environ 41 foulées\nPrès de 2,5 m par foulée en moyenne",
+      "source": "Maćkała & Mero, Journal of Human Kinetics 2013",
+      "hook": "Avance foulée après foulée →"
+    }
+  ],
+  "cta": "Envoie ce post au plus rapide de ta bande",
+  "caption": "9,58 secondes pour entrer dans l'histoire\nTon record à toi compte tout autant\nC'est quoi ton meilleur temps sur 5 km ? 👇\n\nTo each their own finish line\n\n#runningtowards #usainbolt #sprint #running #records"
+}

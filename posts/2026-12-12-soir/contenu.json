@@ -1,0 +1,34 @@
+{
+  "theme": "Pheidippidès et le Spartathlon",
+  "slides": [
+    {
+      "label": "Histoire de la course",
+      "title": "Le vrai exploit de Pheidippidès",
+      "body": "Avant le marathon, il y a eu Sparte",
+      "hook": "Glisse pour la première →"
+    },
+    {
+      "label": "Fait n°1",
+      "title": "Arrivé à Sparte le lendemain",
+      "body": "Selon l'historien grec Hérodote, le messager Pheidippidès arrive à Sparte le lendemain de son départ d'Athènes\nPour demander de l'aide avant la bataille de Marathon",
+      "source": "Hérodote, Histoires, livre VI",
+      "hook": "La 2e en a fait une course →"
+    },
+    {
+      "label": "Fait n°2",
+      "title": "246 km en 36 heures maximum",
+      "body": "Depuis 1983, le Spartathlon relie Athènes à Sparte\nLes coureurs ont 36 heures pour arriver",
+      "source": "Spartathlon (site officiel) · Guinness World Records",
+      "hook": "La 3e est un record de 39 ans →"
+    },
+    {
+      "label": "Fait n°3",
+      "title": "Un record qui a tenu 39 ans",
+      "body": "Le temps de Yiannis Kouros, 20 h 25, tenait depuis 1984\nEn 2023, le Grec Fotis Zisimopoulos le bat en 19 h 55 min 09 s",
+      "source": "Guinness World Records",
+      "hook": "Chaque légende commence par un pas →"
+    }
+  ],
+  "cta": "Envoie ce post à quelqu'un qui rêve d'ultra",
+  "caption": "Il y a plus de 2 500 ans, un messager courait déjà vers sa ligne d'arrivée\nAujourd'hui, le Spartathlon refait son trajet\nTu courrais 246 km, toi ? 👇\n\nTo each their own finish line\n\n#runningtowards #ultratrail #histoire #running #spartathlon"
+}

@@ -1,0 +1,34 @@
+{
+  "theme": "Femmes et demi-fond aux JO",
+  "slides": [
+    {
+      "label": "Femmes et course",
+      "title": "Elles ont dû se battre pour courir",
+      "body": "Les femmes et le demi-fond aux Jeux olympiques",
+      "hook": "Glisse pour la première →"
+    },
+    {
+      "label": "Fait n°1",
+      "title": "1928 : le 800 m supprimé",
+      "body": "Après le 800 m féminin des Jeux d'Amsterdam, de fausses rumeurs de coureuses épuisées font retirer l'épreuve\nPendant 32 ans, aucune course de plus de 200 m pour les femmes aux JO",
+      "source": "Olympics.com · World Athletics",
+      "hook": "La 2e arrive en 1972 →"
+    },
+    {
+      "label": "Fait n°2",
+      "title": "1972 : enfin le 1 500 m",
+      "body": "Aux Jeux de Munich, le 1 500 m féminin fait son entrée\nLa Soviétique Lyudmila Bragina y bat 3 fois le record du monde",
+      "source": "World Athletics · Olympedia",
+      "hook": "La 3e a pris encore plus de temps →"
+    },
+    {
+      "label": "Fait n°3",
+      "title": "1996 : enfin le 5 000 m",
+      "body": "Il faut attendre 1988 pour le 10 000 m féminin, et 1996 pour que le 3 000 m devienne un 5 000 m\nComme chez les hommes",
+      "source": "Olympedia · World Athletics",
+      "hook": "Chaque femme qui court écrit la suite →"
+    }
+  ],
+  "cta": "Envoie ce post à une coureuse qui t'inspire",
+  "caption": "Il a fallu des décennies pour que les femmes courent les mêmes distances que les hommes aux JO\nAujourd'hui, chaque foulée compte double\nQuelle coureuse t'inspire ? 👇\n\nTo each their own finish line\n\n#runningtowards #femmesquicourent #running #course #histoire"
+}

@@ -11,7 +11,8 @@ Chaque jour, préparer les 3 carrousels du lendemain : 3 thèmes différents ent
 
 ## Déroulé (pour chaque carrousel)
 1. Lire tous les `posts/*/contenu.json` pour ne jamais répéter un thème ni un fait.
-2. Choisir un thème lié à la course (santé, histoire, physiologie, mental, records insolites, nutrition, sommeil, femmes et course, débutants…) qui colle à l'esprit de la marque : chacun court vers sa propre ligne d'arrivée, chaque objectif compte.
+2. **Varier les types de posts** (demande de l'utilisateur le 8/12/2026) : chaque jour, mélanger au moins un carrousel **motivation** (une histoire vraie inspirante : dépassement, âge, persévérance… label « Motivation ») et des carrousels **éducatifs** (science, santé, histoire, records insolites). Ne pas enchaîner deux jours avec la même répartition.
+   Choisir un thème lié à la course (santé, histoire, physiologie, mental, records insolites, nutrition, sommeil, femmes et course, débutants…) qui colle à l'esprit de la marque : chacun court vers sa propre ligne d'arrivée, chaque objectif compte.
 3. Trouver 3 faits surprenants, vérifiés sur des sources sérieuses (études, revues scientifiques, organismes officiels). Chaque chiffre doit apparaître dans la source. Pas de conseil médical, pas de chiffre inventé.
 4. Écrire `posts/AAAA-MM-JJ-<créneau>/contenu.json` (date = jour de publication) sur le modèle de `posts/2026-12-08/contenu.json` :
    - 4 slides : couverture (accroche) + 3 faits ; la 5e (logo + appel à partager) est ajoutée automatiquement ;

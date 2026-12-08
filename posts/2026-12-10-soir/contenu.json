@@ -1,0 +1,34 @@
+{
+  "theme": "Histoire des chaussures de running",
+  "slides": [
+    {
+      "label": "Histoire de la chaussure",
+      "title": "Les chaussures qui ont changé la course",
+      "body": "Du gaufrier familial aux règles mondiales",
+      "hook": "Glisse pour la première →"
+    },
+    {
+      "label": "Fait n°1",
+      "title": "Tout a commencé dans un gaufrier",
+      "body": "En 1971, Bill Bowerman, cofondateur de Nike, verse de l'uréthane liquide dans le gaufrier familial pour créer une semelle\nLe gaufrier, un cadeau de mariage, en est ressorti collé",
+      "source": "Nike (histoire officielle)",
+      "hook": "La 2e se mesure en pourcentage →"
+    },
+    {
+      "label": "Fait n°2",
+      "title": "4 % d'énergie en moins",
+      "body": "Testées sur 18 coureurs de haut niveau, des chaussures prototypes ont réduit de 4 % en moyenne l'énergie dépensée pour courir",
+      "source": "Hoogkamer et al., Sports Medicine 2018",
+      "hook": "La 3e a changé les règles →"
+    },
+    {
+      "label": "Fait n°3",
+      "title": "40 mm, pas plus",
+      "body": "En 2020, World Athletics limite l'épaisseur des semelles sur route à 40 mm\nEt interdit en compétition les chaussures en vente depuis moins de 4 mois",
+      "source": "World Athletics, 2020",
+      "hook": "Mais le moteur, c'est toi →"
+    }
+  ],
+  "cta": "Envoie ce post à quelqu'un qui collectionne les paires de running",
+  "caption": "Une semelle peut changer une course, mais c'est toujours toi qui avances\nTu cours avec quelles chaussures ? 👇\n\nTo each their own finish line\n\n#runningtowards #running #chaussures #course #histoire"
+}

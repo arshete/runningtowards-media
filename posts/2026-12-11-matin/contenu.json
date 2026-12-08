@@ -1,0 +1,34 @@
+{
+  "theme": "La course et le cerveau",
+  "slides": [
+    {
+      "label": "Ton cerveau en course",
+      "title": "Ce que la course fait à ton cerveau",
+      "body": "3 découvertes de la science",
+      "hook": "Glisse pour la première →"
+    },
+    {
+      "label": "Fait n°1",
+      "title": "La zone de la mémoire grandit",
+      "body": "Chez 120 adultes de 55 à 80 ans, un an de marche régulière a augmenté de 2 % le volume de l'hippocampe, clé de la mémoire\nDe quoi effacer 1 à 2 ans de vieillissement",
+      "source": "Erickson et al., PNAS 2011",
+      "hook": "La 2e se passe chez la souris →"
+    },
+    {
+      "label": "Fait n°2",
+      "title": "Deux fois plus de nouveaux neurones",
+      "body": "Chez la souris, courir dans une roue a doublé le nombre de nouveaux neurones qui survivent dans l'hippocampe",
+      "source": "van Praag et al., Nature Neuroscience 1999",
+      "hook": "La 3e concerne les plus de 50 ans →"
+    },
+    {
+      "label": "Fait n°3",
+      "title": "Un cerveau plus vif après 50 ans",
+      "body": "36 essais : chez les plus de 50 ans, l'exercice améliore les fonctions cognitives\nSurtout avec des séances de 45 à 60 minutes, d'intensité au moins modérée",
+      "source": "Northey et al., British Journal of Sports Medicine 2018",
+      "hook": "Bouge, ton cerveau te remerciera →"
+    }
+  ],
+  "cta": "Envoie ce post à quelqu'un qui cherche une bonne raison de courir",
+  "caption": "On court pour les jambes, pour le cœur… et aussi pour la tête\nChaque sortie est un cadeau pour ton cerveau\nTu cours plutôt le matin ou le soir ? 👇\n\nTo each their own finish line\n\n#runningtowards #running #cerveau #course #science"
+}
