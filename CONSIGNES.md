@@ -33,5 +33,10 @@ Chaque jour, préparer les 3 carrousels du lendemain : 3 thèmes différents ent
    - Semaine du 10 au 13/12 : Morning Date, Greatness (×2), Roadtrip (×2), Good Intentions, Time, Shadowrun (×2), Sunny Side Up, Energy, Timeless → chercher de nouveaux titres dans le catalogue pour la suite.
    - Si Instagram refuse l'accès à la musique (erreur 403), programmer le Reel sans `audioConfiguration` et le signaler dans le message final.
 
+9. Facebook (choix de l'utilisateur le 8/12/2026) : publier le **même Reel** sur la page Facebook, en post séparé à la même heure, après avoir vérifié dans `getScheduledPosts` qu'aucun post Facebook n'est déjà prévu à cette heure.
+   - Post : provider `facebook`, `facebookData: {"type": "REEL"}`, `autoPublish: true`, même légende, média = le même lien raw `reel.mp4` qu'Instagram.
+   - Pas de musique possible sur Facebook via Metricool : le Reel part avec le son de la vidéo (silence pour l'instant).
+   - Dans le message final, donner aussi le lien `plannerUrl` du post Facebook.
+
 ## Charte
 Crème #F3EFE7 · encre #141414 · terre cuite #B5462A · Cormorant Garamond (titres) · Montserrat (textes). Tout est déjà dans `tools/`.
