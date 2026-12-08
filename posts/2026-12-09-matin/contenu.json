@@ -1,0 +1,34 @@
+{
+  "theme": "Débutants : l'histoire du parkrun",
+  "slides": [
+    {
+      "label": "Courir ensemble",
+      "title": "Ils étaient 13 au départ",
+      "body": "L'histoire d'un 5 km du samedi matin devenu mondial",
+      "hook": "Glisse pour la première →"
+    },
+    {
+      "label": "Fait n°1",
+      "title": "Tout est parti d'une blessure",
+      "body": "Blessé, Paul Sinton-Hewitt ne pouvait plus préparer son marathon\nEn 2004, il lance un 5 km gratuit à Bushy Park, à Londres : 13 coureurs et 5 bénévoles",
+      "source": "AP / ABC News 2024 · ITV News 2026",
+      "hook": "La 2e est un record →"
+    },
+    {
+      "label": "Fait n°2",
+      "title": "6 204 coureurs au même endroit",
+      "body": "Pour sa 1 000e édition en 2024, le parkrun de Bushy Park a battu son record : 6 204 personnes à l'arrivée\nEt 490 records personnels",
+      "source": "Guinness World Records 2024",
+      "hook": "La 3e va te donner envie d'y aller →"
+    },
+    {
+      "label": "Fait n°3",
+      "title": "Un demi-million chaque samedi",
+      "body": "Aujourd'hui, environ 500 000 personnes marchent, courent ou aident chaque samedi\nPlus de 2 800 parcours gratuits dans 23 pays",
+      "source": "ITV News, juin 2026",
+      "hook": "Ton premier 5 km t'attend →"
+    }
+  ],
+  "cta": "Envoie ce post à quelqu'un qui veut commencer à courir",
+  "caption": "Tout a commencé avec 13 coureurs et une envie de partager\nMarcher, trottiner ou courir : chaque 5 km compte\nTu as déjà fait un parkrun ? 👇\n\nTo each their own finish line\n\n#runningtowards #parkrun #running #course #debutant"
+}

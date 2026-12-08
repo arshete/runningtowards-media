@@ -1,0 +1,34 @@
+{
+  "theme": "Hydratation : boire trop",
+  "slides": [
+    {
+      "label": "Boire en courant",
+      "title": "Et si tu buvais trop pendant ta course ?",
+      "body": "Ce qu'une étude sur le marathon de Boston a révélé",
+      "hook": "Glisse pour la première →"
+    },
+    {
+      "label": "Fait n°1",
+      "title": "13 % des coureurs touchés",
+      "body": "Au marathon de Boston 2002, 62 coureurs sur 488 avaient trop peu de sodium dans le sang à l'arrivée\nL'hyponatrémie, souvent liée au fait de trop boire",
+      "source": "Almond et al., New England Journal of Medicine 2005",
+      "hook": "La 2e est un signal d'alerte →"
+    },
+    {
+      "label": "Fait n°2",
+      "title": "Finir plus lourd qu'au départ",
+      "body": "C'était le principal facteur de risque : avoir pris du poids pendant la course\nLes courses de plus de 4 h étaient aussi plus exposées",
+      "source": "Almond et al., New England Journal of Medicine 2005",
+      "hook": "La 3e casse une idée reçue →"
+    },
+    {
+      "label": "Fait n°3",
+      "title": "Pas de règle unique",
+      "body": "Pour les chercheurs, conseiller à tous la même quantité d'eau est probablement dangereux\nChaque corps a ses propres besoins",
+      "source": "Almond et al., New England Journal of Medicine 2005",
+      "hook": "Écoute ton corps →"
+    }
+  ],
+  "cta": "Envoie ce post à quelqu'un qui prépare un marathon",
+  "caption": "Boire, c'est essentiel, mais plus n'est pas toujours mieux\nChaque coureur a ses propres besoins\nEn cas de doute, demande conseil à un professionnel de santé 🤍\n\nTo each their own finish line\n\n#runningtowards #running #marathon #hydratation #course"
+}
