@@ -20,16 +20,17 @@ Chaque jour, préparer les 3 carrousels du lendemain : 3 thèmes différents ent
    - **jamais de point en fin de phrase** ;
    - accroche en bas de chaque slide pour pousser à glisser (dernière : courte, positive) ;
    - légende en français, phrase de marque en anglais, **5 hashtags maximum** dont #runningtowards.
-5. Générer les deux formats, puis regarder chaque slide des deux : aucun texte ne doit déborder ni chevaucher la source ou l'accroche (raccourcir si besoin, le format Instagram est le plus serré) :
-   - TikTok 9:16 : `python3 tools/carousel.py posts/AAAA-MM-JJ-<créneau>/contenu.json posts/AAAA-MM-JJ-<créneau>` → `slideN.jpg`
-   - Instagram 4:5 : `python3 tools/carousel.py posts/AAAA-MM-JJ-<créneau>/contenu.json posts/AAAA-MM-JJ-<créneau> --instagram` → `ig_slideN.jpg`
+5. Générer les slides, puis regarder chacune : aucun texte ne doit déborder ni chevaucher la source ou l'accroche (raccourcir si besoin) :
+   `python3 tools/carousel.py posts/AAAA-MM-JJ-<créneau>/contenu.json posts/AAAA-MM-JJ-<créneau>` → `slideN.jpg`
+   (l'option `--instagram`, format 4:5, ne sert plus depuis le passage aux Reels)
 6. Commit + push sur `main`.
 7. Programmer dans Metricool (brand 7662651) sur TikTok à l'heure du créneau (Europe/Paris) avec `autoPublish: true` (publication automatique en public, choix de l'utilisateur le 7/12/2026), `autoAddMusic: true` (musique choisie par TikTok), `commercialContentOwnBrand: true`, médias = liens `https://raw.githubusercontent.com/arshete/runningtowards-media/main/posts/AAAA-MM-JJ-<créneau>/slideN.jpg`.
 8. Instagram : publier le carrousel en **Reel diaporama avec musique** (choix de l'utilisateur le 8/12/2026, remplace les carrousels Instagram), en post séparé à la même heure. Avant, vérifier dans `getScheduledPosts` qu'aucun post Instagram n'est déjà prévu à cette heure (pas de doublon).
-   - Vidéo : `bash tools/reel.sh posts/AAAA-MM-JJ-<créneau>` → `reel.mp4` (les 5 slides 9:16, ~16 s), commit + push, vérifier que le lien raw répond en 200.
+   - Vidéo : `python3 tools/reel.py posts/AAAA-MM-JJ-<créneau>` → `reel.mp4` (les 5 slides 9:16, 21 s : couverture 3 s, faits 5,5 s pour avoir le temps de lire, fin 3,5 s ; l'accroche de couverture devient « Reste jusqu'au bout → » car on ne glisse pas dans un Reel). Regarder 2 ou 3 images de la vidéo, commit + push, vérifier que le lien raw répond en 200.
    - Post : provider `instagram`, `instagramData: {"type": "REEL", "showReelOnFeed": true, "audioConfiguration": {"audioId": "<id numérique>"}}`, `autoPublish: true`, même légende, média = `https://raw.githubusercontent.com/arshete/runningtowards-media/main/posts/AAAA-MM-JJ-<créneau>/reel.mp4`.
    - Musique : le compte est un compte de marque, seule la **musique sous licence** (`audioType: music`) est sûre. Ne jamais utiliser un `original_sound` (copie de chanson connue, risque de son coupé). Chercher les sons tendance de la semaine sur le web ; s'ils ne sont pas disponibles en `music`, chercher dans le catalogue par ambiance (ex. « upbeat morning run », « inspiring », « energy ») : un terme de recherche renvoie une liste de candidats, choisir un `audioId` numérique d'un titre `music` qui colle au thème. Varier les musiques d'un jour à l'autre et noter le titre choisi dans `contenu.json` (champ `"musique_instagram"`).
    - Déjà utilisés : Sunny Side Up – Nick Gallant (384023976079933), Energy – Giulio Cercato (1223134719013093), Time – Giulio Cercato (1803086520659611). Autres trouvés : Greatness – Jordan Olmos (1744948239772680), Good Intentions – Giulio Cercato (176637328676799), Shadowrun – Adam Griffith (1776430289811206), Morning Date – The Poison Oaks (1890086947747170), Roadtrip (Instrumental) – Sugartapes (854993129465626), Timeless – Duffrey (429477744524604).
+   - Semaine du 10 au 13/12 : Morning Date, Greatness (×2), Roadtrip (×2), Good Intentions, Time, Shadowrun (×2), Sunny Side Up, Energy, Timeless → chercher de nouveaux titres dans le catalogue pour la suite.
    - Si Instagram refuse l'accès à la musique (erreur 403), programmer le Reel sans `audioConfiguration` et le signaler dans le message final.
 
 ## Charte
