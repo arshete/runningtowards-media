@@ -35,5 +35,11 @@ Chaque jour, préparer les 3 carrousels du lendemain : 3 thèmes différents ent
 
 9. **Pas de Facebook** (décision de l'utilisateur le 9/12/2026 : pas de musique possible sur Facebook via Metricool). Ne rien programmer sur Facebook.
 
+10. **Threads** (choix de l'utilisateur le 9/12/2026) : réseau de conversation, on y écrit du texte, on ne recopie pas les carrousels. 1 à 2 messages par jour maximum. Vérifier dans `getScheduledPosts` qu'aucun post Threads n'est déjà prévu ce jour-là.
+   - **Le fil du jour, à 12:30** : un fil de 5 messages tiré d'un des carrousels du jour (faits déjà vérifiés, aucun fait nouveau) : 1 accroche (+ 🧵) avec l'image `slide1.jpg` du carrousel, 1 message par fait avec sa source entre parenthèses, 1 message final qui pose une question + « To each their own finish line ». Chaque message ≤ 500 caractères, pas de point en fin de phrase, pas de hashtag. Format Metricool : provider `threads`, `threadsData: {}`, les messages 2 à 5 dans `descendants` (chacun avec `text`, `media: []`, `providers: [{"network": "threads"}]`, `threadsData: {}`), `autoPublish: true`.
+   - **La question du soir, à 20:30, 2 à 3 fois par semaine** : un message court sans image qui appelle des réponses, en lien avec un thème du jour (« Tu cours avec ou sans musique ? »). Jamais de conseil médical.
+   - **Les coulisses, 1 fois par semaine (dimanche 11:00)** : un fil sur la construction de la marque (nom, logo, t-shirt en développement, tests, lancement prévu au printemps 2027). Ne jamais citer de fournisseur, de prix, ni de démarche administrative ou juridique. Image : une slide de marque (exemple : `posts/threads/2026-12-13-coulisses.jpg`).
+   - Dans le message final, donner le lien `plannerUrl` de chaque post Threads.
+
 ## Charte
 Crème #F3EFE7 · encre #141414 · terre cuite #B5462A · Cormorant Garamond (titres) · Montserrat (textes). Tout est déjà dans `tools/`.
