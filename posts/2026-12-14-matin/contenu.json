@@ -1,0 +1,34 @@
+{
+  "theme": "Le point de côté",
+  "slides": [
+    {
+      "label": "Science",
+      "title": "Le point de côté, ce mystère",
+      "body": "3 choses que la science a découvertes",
+      "hook": "Glisse pour la première →"
+    },
+    {
+      "label": "Fait n°1",
+      "title": "7 coureurs sur 10",
+      "body": "Environ 70 % des coureurs disent avoir eu un point de côté au cours de l'année\nTu n'es vraiment pas seul",
+      "source": "Morton & Callister, Sports Medicine 2015",
+      "hook": "La 2e va te surprendre →"
+    },
+    {
+      "label": "Fait n°2",
+      "title": "Les nageurs aussi",
+      "body": "Dans une étude sur 965 sportifs, 75 % des nageurs en avaient souffert, 69 % des coureurs\nEt seulement 32 % des cyclistes",
+      "source": "Morton & Callister, Sports Medicine 2015",
+      "hook": "Et la cause ? →"
+    },
+    {
+      "label": "Fait n°3",
+      "title": "Sans doute pas le diaphragme",
+      "body": "La piste la plus sérieuse : une irritation de la membrane qui tapisse l'abdomen\nEt il devient plus rare avec l'âge",
+      "source": "Morton & Callister, Sports Medicine 2015",
+      "hook": "Respire, tu vas y arriver →"
+    }
+  ],
+  "cta": "Envoie ce post à quelqu'un qui a toujours un point de côté",
+  "caption": "Le point de côté touche presque tout le monde, même les nageurs\nEt la science n'a pas encore tout compris\nTu en as souvent, toi ? 👇\n\nTo each their own finish line\n\n#runningtowards #running #course #science #santé"
+}

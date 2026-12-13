@@ -1,0 +1,34 @@
+{
+  "theme": "La météo idéale pour courir un marathon",
+  "slides": [
+    {
+      "label": "Science",
+      "title": "La météo parfaite pour courir",
+      "body": "Ce que 1,8 million de marathoniens ont révélé",
+      "hook": "Glisse pour la première →"
+    },
+    {
+      "label": "Fait n°1",
+      "title": "Entre 3,8 et 9,9 °C",
+      "body": "Sur 1 791 972 arrivées à 6 grands marathons entre 2001 et 2010, la vitesse était maximale entre 3,8 et 9,9 °C\nSelon le niveau des coureurs",
+      "source": "El Helou et al., PLoS ONE 2012",
+      "hook": "Et quand il fait chaud ? →"
+    },
+    {
+      "label": "Fait n°2",
+      "title": "Chicago 2007 : 30,74 % d'abandons",
+      "body": "Par 25 °C, près d'un coureur sur trois n'a pas fini\nLe taux le plus élevé des 60 courses étudiées",
+      "source": "El Helou et al., PLoS ONE 2012",
+      "hook": "La 3e se passe à Londres →"
+    },
+    {
+      "label": "Fait n°3",
+      "title": "17 minutes de plus",
+      "body": "En 2007, le marathon de Londres se court par 19,1 °C, chaud pour la ville\nLe temps moyen des participants est 17 min plus lent que d'habitude",
+      "source": "El Helou et al., PLoS ONE 2012",
+      "hook": "L'hiver, c'est ta saison →"
+    }
+  ],
+  "cta": "Envoie ce post à ton binôme de sorties d'hiver",
+  "caption": "Le froid, c'est peut-être ton meilleur allié\nLes chiffres de 1,8 million de marathoniens le montrent\nTu préfères courir l'hiver ou l'été ? 👇\n\nTo each their own finish line\n\n#runningtowards #marathon #running #course #hiver"
+}

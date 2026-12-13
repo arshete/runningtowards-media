@@ -1,0 +1,34 @@
+{
+  "theme": "Motivation : Terry Fox et le Marathon de l'espoir",
+  "slides": [
+    {
+      "label": "Motivation",
+      "title": "Un marathon par jour sur une jambe",
+      "body": "L'histoire de Terry Fox",
+      "hook": "Glisse pour la première →"
+    },
+    {
+      "label": "Fait n°1",
+      "title": "Amputé à 18 ans",
+      "body": "En 1977, Terry Fox, étudiant canadien, perd sa jambe droite à cause d'un cancer des os\nIl décide de traverser le Canada en courant",
+      "source": "L'Encyclopédie canadienne · Université Simon Fraser",
+      "hook": "La 2e est presque irréelle →"
+    },
+    {
+      "label": "Fait n°2",
+      "title": "5 373 km en 143 jours",
+      "body": "Parti de St. John's le 12 avril 1980, il court environ 42 km par jour avec une prothèse\nLe cancer l'arrête près de Thunder Bay, le 1er septembre",
+      "source": "L'Encyclopédie canadienne · Université Simon Fraser",
+      "hook": "Son histoire continue →"
+    },
+    {
+      "label": "Fait n°3",
+      "title": "Plus de 850 millions de dollars",
+      "body": "Terry Fox meurt en 1981, à 22 ans\nDepuis, sa fondation a récolté plus de 850 millions de dollars pour la recherche contre le cancer",
+      "source": "Université Simon Fraser · L'Encyclopédie canadienne",
+      "hook": "Chaque pas compte →"
+    }
+  ],
+  "cta": "Envoie ce post à quelqu'un qui ne lâche jamais rien",
+  "caption": "Il n'a pas atteint l'océan Pacifique, mais il a fait courir le monde entier\nTerry Fox, 22 ans, une jambe et une ligne d'arrivée bien à lui\nQui t'inspire à ne jamais lâcher ? 👇\n\nTo each their own finish line\n\n#runningtowards #motivation #running #terryfox #course"
+}
