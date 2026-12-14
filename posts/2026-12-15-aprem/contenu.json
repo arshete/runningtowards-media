@@ -1,0 +1,34 @@
+{
+  "theme": "Courir en musique : ce que dit la science",
+  "slides": [
+    {
+      "label": "Science",
+      "title": "Courir en musique, ça change quoi ?",
+      "body": "Ce que 139 études ont montré",
+      "hook": "Glisse pour la première →"
+    },
+    {
+      "label": "Fait n°1",
+      "title": "Plus de plaisir, moins d'effort ressenti",
+      "body": "Sur 139 études et 3 599 participants, la musique rend l'effort plus agréable et le fait paraître moins dur\nEt les performances s'améliorent un peu",
+      "source": "Terry et al., Psychological Bulletin 2020",
+      "hook": "Le tempo compte →"
+    },
+    {
+      "label": "Fait n°2",
+      "title": "Le tempo rapide gagne",
+      "body": "L'effet sur la performance est plus fort avec une musique rapide qu'avec un tempo lent ou moyen",
+      "source": "Terry et al., Psychological Bulletin 2020",
+      "hook": "Et ton cœur ? →"
+    },
+    {
+      "label": "Fait n°3",
+      "title": "Ton cœur ne ralentit pas",
+      "body": "Aucun effet notable sur la fréquence cardiaque\nMais une meilleure efficacité dans l'utilisation de l'oxygène",
+      "source": "Terry et al., Psychological Bulletin 2020",
+      "hook": "Monte le son →"
+    }
+  ],
+  "cta": "Envoie ce post à la personne qui fait tes playlists de course",
+  "caption": "La musique ne fait pas courir à ta place, mais elle rend chaque kilomètre plus agréable\nC'est ce que montrent 139 études\nTu cours avec ou sans musique ? 👇\n\nTo each their own finish line\n\n#runningtowards #running #musique #course #science"
+}

@@ -1,0 +1,34 @@
+{
+  "theme": "Motivation : Abebe Bikila, pieds nus jusqu'à l'or",
+  "slides": [
+    {
+      "label": "Motivation",
+      "title": "Champion olympique pieds nus",
+      "body": "L'histoire d'Abebe Bikila",
+      "hook": "Glisse pour la première →"
+    },
+    {
+      "label": "Fait n°1",
+      "title": "Rome 1960, sans chaussures",
+      "body": "Aucune paire à sa taille : l'Éthiopien court le marathon pieds nus, comme à l'entraînement\nIl gagne en 2 h 15 min 16 s, record du monde",
+      "source": "Olympics.com · World Athletics",
+      "hook": "4 ans plus tard →"
+    },
+    {
+      "label": "Fait n°2",
+      "title": "40 jours après une opération",
+      "body": "Opéré de l'appendicite 40 jours avant Tokyo 1964, il gagne avec 4 min 7 s d'avance\nLe premier à remporter deux marathons olympiques",
+      "source": "World Athletics · Olympics.com",
+      "hook": "Et après l'arrivée ? →"
+    },
+    {
+      "label": "Fait n°3",
+      "title": "De la gym après 42 km",
+      "body": "La ligne passée, il refuse la couverture et enchaîne des exercices devant 75 000 spectateurs",
+      "source": "World Athletics",
+      "hook": "Rien ne t'arrête →"
+    }
+  ],
+  "cta": "Envoie ce post à quelqu'un qui n'a besoin de rien pour courir",
+  "caption": "Pas de chaussures à Rome, une opération avant Tokyo, et deux fois l'or au marathon\nAbebe Bikila a couru vers sa ligne d'arrivée avec ce qu'il avait\nQu'est-ce qui te pousse à sortir courir ? 👇\n\nTo each their own finish line\n\n#runningtowards #motivation #marathon #running #course"
+}
