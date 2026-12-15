@@ -1,0 +1,34 @@
+{
+  "theme": "Mental : la magie des temps ronds au marathon",
+  "slides": [
+    {
+      "label": "Mental",
+      "title": "Pourquoi 3 h 59 nous obsède",
+      "body": "Ce que 9,5 millions de marathons révèlent",
+      "hook": "Glisse pour comprendre →"
+    },
+    {
+      "label": "Fait n°1",
+      "title": "Les temps ronds nous attirent",
+      "body": "Sur 9 524 071 temps d'arrivée, les chercheurs voient des pics nets autour des chiffres ronds, comme 4 heures\nUn simple chiffre devient une ligne d'arrivée",
+      "source": "Allen et al., Management Science 2017 (NBER 2014)",
+      "hook": "La barre des 4 h en chiffres →"
+    },
+    {
+      "label": "Fait n°2",
+      "title": "300 324 contre 212 477",
+      "body": "300 324 coureurs ont fini dans les 3 minutes avant la barre des 4 h\nSeulement 212 477 dans les 3 minutes après",
+      "source": "TrainingPeaks 2019, d'après Allen et al.",
+      "hook": "Et ce n'est pas grâce aux lièvres →"
+    },
+    {
+      "label": "Fait n°3",
+      "title": "Tout se joue dans la tête",
+      "body": "Ni les meneurs d'allure, ni les qualifications pour Boston ne suffisent à expliquer ces pics\nC'est l'objectif lui-même qui compte",
+      "source": "Allen et al., Management Science 2017 (NBER 2014)",
+      "hook": "Choisis le tien →"
+    }
+  ],
+  "cta": "Envoie ce post à quelqu'un qui a un chrono en tête",
+  "caption": "Un chiffre rond n'a rien de magique, et pourtant il nous fait avancer\n4 h, 30 minutes au 5 km ou juste finir : chaque objectif compte\nC'est quoi le tien ? 👇\n\nTo each their own finish line\n\n#runningtowards #marathon #running #mental #objectif"
+}
